@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2005/Atom" xmlns:ns1="http://purl.org/rss/1.0/modules/syndication/" xmlns:ns2="com-wordpress:feed-additions:1" version="2.0">
+
+<channel>
+	<title>- DerWesten.de</title>
+	<ns0:link href="https://www.derwesten.de/feed" rel="self" type="application/rss+xml" />
+	<link>https://www.derwesten.de/</link>
+	<description>Aktuelle Nachrichten aus dem Ruhrgebiet, NRW, Deutschland und der Welt! Außerdem alle News über Promis, TV-Shows, Politik und Wirtschaft.</description>
+	<lastBuildDate>Fri, 11 Dec 2026 10:26:48 +0000</lastBuildDate>
+	<language>de</language>
+	<ns1:updatePeriod>
+	hourly	</ns1:updatePeriod>
+	<ns1:updateFrequency>
+	1	</ns1:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://www.derwesten.de/wp-content/uploads/sites/8/2026/08/cropped-der-westen-favicon-wp-vip.png?w=32</url>
+	<title>- DerWesten.de</title>
+	<link>https://www.derwesten.de/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<ns2:site>201490955</ns2:site>	<item>
+		<title>BVB-Star Schlotterbeck im Sommer weg? Klub trifft Transfer-Entscheidung</title>
+		<link>https://www.derwesten.de/sport/fussball/bvb/bvb-nico-schlotterbeck-transfer-barcelona-ausstiegsklausel-id302215448.html</link>
+		
+		<dc:creator>Daniel Sobolewski</dc:creator>
+		<pubDate>Fri, 11 Dec 2026 10:26:45 +0000</pubDate>
+				<category>BVB</category>
+		<category>BVB-Transfers</category>
+		<guid isPermaLink="false">https://www.derwesten.de/?p=302215448</guid>
+
+					<description>Um BVB-Star Nico Schlotterbeck halten sich hartnäckig Wechselgerüchte. Nun gibt es bei einem europäischen Spitzenklub offenbar ein Umdenken.</description>
+		
+		
+		
+		<enclosure url="https://www.derwesten.de/wp-content/uploads/sites/8/2026/12/schlotterbeck.jpg?w=1200&amp;h=800&amp;crop=1" length="167886" type="image/jpeg" /><ns2:post-id>302215448</ns2:post-id>	</item>
+		<item>
+		<title>„Bares für Rares“-Star aus Münster redet Rarität schlecht: Und schlägt dann selbst zu</title>
+		<link>https://www.derwesten.de/region/bares-fuer-rares-daniel-meyer-krippe-weihnachten-muenster-id302215444.html</link>
+		
+		<dc:creator>Dominik Göttker</dc:creator>
+		<pubDate>Fri, 11 Dec 2026 10:26:06 +0000</pubDate>
+				<category>Region</category>
+		<guid isPermaLink="false">https://www.derwesten.de/?p=302215444</guid>
+
+					<description>„Bares für Rares“-Star Daniel Meyer kritisiert zunächst eine alte Weihnachtskrippe. Am Ende kauft er sie selbst. </description>
+		
+		
+		
+		<enclosure url="https://www.derwesten.de/wp-content/uploads/sites/8/2026/12/daniel-meyer-krippe.jpg?w=1200&amp;h=721&amp;crop=1" length="132073" type="image/jpeg" /><ns2:post-id>302215444</ns2:post-id>	</item>
+		<item>
+		<title>Israel-Präsident Netanjahu abgewählt – kampflos aufgeben will er aber nicht</title>
+		<link>https://www.derwesten.de/politik/israel-praesidentschaft-benjamin-netanjahu-gadi-eisenkot-uebernahme-id302215420.html</link>
+		
+		<dc:creator>Svenja Brüning</dc:creator>
+		<pubDate>Fri, 11 Dec 2026 10:16:20 +0000</pubDate>
+				<category>Politik</category>
+		<guid isPermaLink="false">https://www.derwesten.de/?p=302215420</guid>
+
+					<description>Gadi Eisenkot wird neuer Ministerpräsident Israels und löst Benjamin Netanjahu ab. Der Machtwechsel sorgt für heftige Reaktionen im In- und Ausland.</description>
+		
+		
+		
+		<enclosure url="https://www.derwesten.de/wp-content/uploads/sites/8/2026/12/eisenkot-e6c3cb.jpg?w=1200&amp;h=800&amp;crop=1" length="200018" type="image/jpeg" /><ns2:post-id>302215420</ns2:post-id>	</item>
+		<item>
+		<title>Zerstückelte Leiche im Wald entdeckt: DNA führt Ermittler nach Hagen</title>
+		<link>https://www.derwesten.de/region/hagen-leiche-zerstueckelt-polizei-aktenzeichen-xy-id302215517.html</link>
+		
+		<dc:creator>Lorenzo Gammuto</dc:creator>
+		<pubDate>Fri, 11 Dec 2026 10:13:02 +0000</pubDate>
+				<category>Region</category>
+		<category>Polizeieinsätze NRW</category>
+		<guid isPermaLink="false">https://www.derwesten.de/?p=302215517</guid>
+
+					<description>Nach dem Fund einer zerstückelten Leiche in Schleswig-Holstein haben Ermittler die Identität des Toten geklärt. Er stammt aus Hagen. </description>
+		
+		
+		
+		<enclosure url="https://www.derwesten.de/wp-content/uploads/sites/8/2026/01/blaulicht-nrw19.jpg?w=1200&amp;h=815&amp;crop=1" length="72999" type="image/jpeg" /><ns2:post-id>302215517</ns2:post-id>	</item>
+		<item>
+		<title>Dritter Advent in NRW: Statt Winterzauber gibt es Regen und graue Wolken</title>
+		<link>https://www.derwesten.de/region/nrw-wetter-schnee-regen-wolken-dritte-adventswochenende-id302215493.html</link>
+		
+		<dc:creator>Lorenzo Gammuto</dc:creator>
+		<pubDate>Fri, 11 Dec 2026 09:58:46 +0000</pubDate>
+				<category>Region</category>
+		<guid isPermaLink="false">https://www.derwesten.de/?p=302215493</guid>
+
+					<description>Die Menschen in NRW müssen sich am dritten Adventswochenende auf ungemütliches Wetter einstellen.</description>
+		
+		
+		
+		<enclosure url="https://www.derwesten.de/wp-content/uploads/sites/8/2026/12/regen.jpg?w=1200&amp;h=801&amp;crop=1" length="1016799" type="image/jpeg" /><ns2:post-id>302215493</ns2:post-id>	</item>
+		</channel>
+</rss>
